@@ -1,6 +1,6 @@
 # Kommandon
 
-Git
+git
 - clone *URL*
 - commit -m "*MEDDELANDE*"
 - push
