@@ -2,7 +2,7 @@
 
 Git
 - clone *URL*
-- commit -m "MEDDELANDE"
+- commit -m "*MEDDELANDE*"
 - push
 - pull
 - add *FILNAMN*
