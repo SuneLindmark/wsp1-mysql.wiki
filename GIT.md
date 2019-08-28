@@ -5,4 +5,4 @@ Git
 - commit -m "MEDDELANDE"
 - push
 - pull
-- add *FILNAMN"
+- add *FILNAMN*
