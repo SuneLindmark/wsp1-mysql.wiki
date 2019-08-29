@@ -8,7 +8,7 @@ localhost/~sune
 
 I /etc/apache2/mods-available
 - sudo nano php7.2.conf
--  #dom sista 5 linjerna kod
+- "#" dom sista 5 linjerna kod
 
 ## PHP
 
