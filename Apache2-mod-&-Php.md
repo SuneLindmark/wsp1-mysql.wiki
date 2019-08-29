@@ -16,4 +16,4 @@ I public_html
 - nano info.php
 
 I info.php
-- <?php phpinfo(); ?>
+- "<?php phpinfo(); ?>"
